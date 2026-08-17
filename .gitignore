@@ -1,0 +1,5 @@
+node_modules
+*.xlsx
+local_db_store.json
+.env
+dist
